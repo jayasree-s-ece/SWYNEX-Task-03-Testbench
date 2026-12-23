@@ -1,0 +1,6 @@
+UPLOAD GUIDE
+1. Create a new GitHub repository named SWYNEX-Task-03-Testbench.
+2. Upload the contents of this folder to the repository (not only the ZIP file).
+3. Check that README.md, verilog/, validation/, the three supplied CSV files and validation-results.csv are visible.
+4. Submit the GitHub repository URL through the same Swynex submission channel/portal used for Tasks 01 and 02. The Task 03 brief does not name a separate upload URL.
+5. Keep the ModelSim screenshots as evidence. Do not alter the PASS results unless the simulator output changes.
